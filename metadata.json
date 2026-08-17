@@ -1,0 +1,6 @@
+{
+  "name": "SafeRoute - Women's Safety Route Planner",
+  "description": "Intelligent safety-scored navigation, crowd-sourced risk reporting, real-time SOS tracking, and authority heatmap dashboard.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
